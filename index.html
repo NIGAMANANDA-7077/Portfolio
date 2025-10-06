@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!--=============== FAVICON ===============-->
+  <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+
+  <!--=============== REMIXICONS ===============-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+
+  <!--=============== SWIPER CSS ===============-->
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+
+  <!--=============== CSS ===============-->
+  <link rel="stylesheet" href="styles.css">
+   
+  <title>Responsive portfolio website Anid - Bedimcode</title>
+</head>
+<body>
+  <!--==================== HEADER ====================-->
+  <header class="header" id="header">
+    <div class="blob-animate"></div>
+    <nav class="nav container">
+      <a href="#about" class="nav__logo">Nigam</a>
+      <div class="nav_menu">
+        <ul class="nav__list">
+          <li><a href="#about" class="nav__link active-link">About Me</a></li>
+          <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+          <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!--==================== MAIN ====================-->
+  <main class="main">
+
+    <!--==================== HOME ====================-->
+    <section class="home section">
+      <div class="home__shadow"></div>
+      <div class="home__container container grid">
+        <div class="home__data">
+          <h3 class="home__greeting">Hello, I'm</h3>
+          <h1 class="home__name">Nigam<br>Garanaik</h1>
+        </div>
+        <div class="home__img">
+          <div class="blob-animate"></div>
+          <img src="assets/img/home-perfil.png" alt="image" class="home__perfil">
+        </div>
+        <div class="home__info">
+          <div class="home__profession-1">Developer</div>
+          <div class="home__profession-2">Designer</div>
+        </div>
+        <div class="home__social">
+          <a href="https://www.linkedin.com/in/nigamananda-garanaik" target="_blank" class="home__social-link">
+            <i class="ri-linkedin-box-line"></i>
+          </a>
+          <a href="https://github.com/NIGAMANANDA-7077" target="_blank" class="home__social-link">
+            <i class="ri-github-line"></i>
+          </a>
+        </div>
+        <a href="assets/pdf/newupdateNIGAMANANDARESUME.pdf" download target="_blank" class="home__cv">
+          RESUME <i class="ri-file-download-fill"></i>
+        </a>
+      </div>
+    </section>
+     <!--==================== ABOUT ====================-->
+         <section class="about section" id="about">
+            <div class="about__shadow"></div>
+            <div class="about__container container grid">
+                <div class="about__data">
+                    <h2 class="section__title">
+                        <span>Creativity</span>
+                        <br>Is my passion
+                    </h2>
+                    <p class="about__description">
+                        I'm a web <b>developer and designer</b> passionate 
+                        about experimenting with new <b>skills and creativity.</b> 
+                        Driven by learning and curiosity, I'm always looking to 
+                        explore and learn new development and design skills.
+                    </p>
+                    <a href="assets/pdf/newupdateNIGAMANANDARESUME.pdf" download target="_blank" class="button">
+                        Resume <i class="ri-file-list-2-line"></i>
+                    </a>
+                </div>
+                <div class="about__image">
+                    <div class="blob-animate"></div>
+                    <div class="blob-animate"></div>
+                    <img src="assets/img/about-perfil.png" alt="image" class="about__perfil">
+                </div>
+                
+            </div>
+         </section>
+    
+
+
+    <!--==================== PROJECTS ====================-->
+  <section class="projects section" id="projects">
+  <h2 class="section__title">I Make Incredible <br><span>Projects</span></h2>
+  
+  <div class="swiper projects__swiper container">
+    <div class="swiper-wrapper">
+      
+      <!-- Slide 1 -->
+      <div class="swiper-slide">
+        <article class="projects__card">
+          <div class="projects__number">
+            <h1>01</h1>
+            <h3>Web</h3>
+          </div>
+          <div class="projects__data">
+            <h1 class="projects__title">Project <br>To do List</h1>
+            <p class="projects__subtitle">Technologies used</p>
+            <p class="projects__description">HTML, CSS, JavaScript</p>
+          </div>
+          <div class="projects__image">
+            <img src="assets/img/projects-1.png" alt="project image" class="projects__img">
+            <a href="projects/todolist/index.html" target="_blank" class="projects__button">
+              <i class="ri-arrow-right-up-long-line"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="swiper-slide">
+        <article class="projects__card">
+          <div class="projects__number">
+            <h1>02</h1>
+            <h3>Web2</h3>
+          </div>
+          <div class="projects__data">
+            <h1 class="projects__title">Project <br>Weather</h1>
+            <p class="projects__subtitle">Technologies used</p>
+            <p class="projects__description">HTML, CSS, JavaScript</p>
+          </div>
+          <div class="projects__image">
+            <img src="assets/img/projects-1.png" alt="project image" class="projects__img">
+            <a href="projects/weather/index.html" target="_blank" class="projects__button">
+              <i class="ri-arrow-right-up-long-line"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+      <!-- Slide 3 -->
+      <div class="swiper-slide">
+        <article class="projects__card">
+          <div class="projects__number">
+            <h1>03</h1>
+            <h3>Web3</h3>
+          </div>
+          <div class="projects__data">
+            <h1 class="projects__title">Project <br>Chess Tic Toe</h1>
+            <p class="projects__subtitle">Technologies used</p>
+            <p class="projects__description">HTML, CSS, JavaScript</p>
+          </div>
+          <div class="projects__image">
+            <img src="assets/img/projects-1.png" alt="project image" class="projects__img">
+            <a href="projects/simplegame/index.html" target="_blank" class="projects__button">
+              <i class="ri-arrow-right-up-long-line"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+      <!-- Slide 4-->
+      <div class="swiper-slide">
+        <article class="projects__card">
+          <div class="projects__number">
+            <h1>04</h1>
+            <h3>Web4</h3>
+          </div>
+          <div class="projects__data">
+            <h1 class="projects__title">Project <br>Digital Clock </h1>
+            <p class="projects__subtitle">Technologies used</p>
+            <p class="projects__description">HTML, CSS, JavaScript</p>
+          </div>
+          <div class="projects__image">
+            <img src="assets/img/projects-1.png" alt="project image" class="projects__img">
+            <a href="projects/Digital Clock Application/index.html" target="_blank" class="projects__button">
+              <i class="ri-arrow-right-up-long-line"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+      <!-- Add more swiper-slide here -->
+    </div>
+
+
+  </div>
+</section>
+ <!--==================== work ====================-->
+<section class="work section">
+  <h2 class="section__title">
+    <span>My Work</span>
+    <br> Experience
+  </h2>
+
+  <div class="work__container container grid">
+    <div class="work__tabs">
+      <!-- Button Experience -->
+      <button class="work__button work-active" data-target="#experience">
+        Experience <i class="ri-briefcase-3-line"></i>
+      </button>
+
+      <!-- Button Education -->
+      <button class="work__button" data-target="#education">
+        Education <i class="ri-graduation-cap-line"></i>
+      </button>
+    </div>
+
+    <div class="work__area">
+      <div class="work__line"></div>
+
+      <!-- Content Experience -->
+      <div class="work__content work-active" data-content id="experience">
+        <div class="work__card">
+          <div class="work__data">
+            <div>
+              <h1 class="work__title">Front end Development INTERNSHIP</h1>
+              <a href="https://skillsbuild.org/" target="_blank"><h3 class="work__subtitle">IBM SkillsBuild</h3></a>
+            </div>
+            <h2 class="work__year">2025</h2>
+          </div>
+          <p class="work__description">
+            Web developing technologies such as Html,
+            Css, JavaScript, assisting with web optimization.
+          </p>
+           
+        </div>
+      </div>
+
+      <!-- Content Education -->
+      <div class="work__content" data-content id="education">
+
+        <div class="work__card">
+          <div class="work__data">
+            <div>
+              <h1 class="work__title">+2 <br> Science</h1>
+              <h3 class="work__subtitle">Utkal University</h3>
+            </div>
+            <h2 class="work__year">2018</h2>
+          </div>
+          <p class="work__description">
+            College student learning with PCM.
+          </p>
+        </div>
+        
+
+        <div class="work__card">
+          <div class="work__data">
+            <div>
+              <h1 class="work__title">+3 <br> Mathematics Hons</h1>
+              <h3 class="work__subtitle">Utkal University</h3>
+            </div>
+            <h2 class="work__year">2020</h2>
+          </div>
+          <p class="work__description">
+            College student learning Mathematics.
+          </p>
+        </div>
+
+        <div class="work__card">
+          <div class="work__data">
+            <div>
+              <h1 class="work__title">MCA</h1>
+              <h3 class="work__subtitle">BPUT</h3>
+            </div>
+            <h2 class="work__year">2024</h2>
+          </div>
+          <p class="work__description">
+            Master of Computer Application with specialization in Software Development.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  </main>
+<!--==================== CONTACT ====================-->
+<section class="contact section" id="contact">
+  <div class="contact__container container grid">
+
+    <!-- Contact Data -->
+    <div class="contact__data">
+      <h2 class="section__title">Contact Me</h2>
+      <p class="contact__description">Tell me about your next project.</p>
+      
+      <button class="contact__button button" id="contact-btn">
+        Copy email <i class="ri-file-copy-line"></i>
+      </button>
+      
+      <!-- Enter your email -->
+      <span class="contact__email" id="contact-email">ngaranaik@email.com</span>
+    </div>
+
+    <!-- Contact Content -->
+    <div class="contact__content grid">
+
+      <!-- Info -->
+      <div class="contact__info grid">
+        <div>
+          <h3 class="contact__title">Email</h3>
+          <address class="contact__address">ngaranaik@email.com</address>
+        </div>
+        <div>
+          <h3 class="contact__title">Location</h3>
+          <address class="contact__address">Mancheswar, Bhubaneswar</address>
+        </div>
+      </div>
+
+      <!-- Social -->
+      <div class="contact__social">
+        <h3 class="contact__title">Social Media</h3>
+        <div class="contact__links">
+          <a href="https://www.linkedin.com/in/nigamananda-garanaik" target="_blank" class="contact__link">
+            Linkedin <i class="ri-arrow-right-up-long-line"></i>
+          </a>
+          <a href="https://github.com/nigamananda-garanaik" target="_blank" class="contact__link">
+            GitHub <i class="ri-arrow-right-up-long-line"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Write Me -->
+      <div class="contact__write">
+        <h3 class="contact__title">Write Me & We'll Talk</h3>
+        <div class="contact__links">
+          <a href="https://api.whatsapp.com/send?phone=7815003120" target="_blank" class="contact__link">
+            WhatsApp <i class="ri-arrow-right-up-long-line"></i>
+          </a>
+          <a href="https://www.instagram.com/nigam_7_/" target="_blank" class="contact__link">
+            Instagram <i class="ri-arrow-right-up-long-line"></i>
+          </a>
+          <a href="https://web.telegram.org/k/#@NIGAMANANDA_GARANAIK" target="_blank" class="contact__link">
+            Telegram <i class="ri-arrow-right-up-long-line"></i>
+          </a>
+        </div>
+      </div>
+
+    </div> <!-- End contact__content -->
+  </div> <!-- End contact__container -->
+</section>
+
+
+  <!--==================== FOOTER ====================-->
+ <footer class="footer grid">
+<div class="blob-animate"></div>
+<div class="footer__copy">
+All Rights Reserved By <span>Nigamananda Garanaik</span>
+</div>
+<div class="footer__year">
+&#169; <span id="footer-year"></span>
+</div>
+</footer>
+  <!--=============== SCRIPTS ===============-->
+  <script src="assets/js/scrollreveal.min.js"></script>
+  <script src="https://unpkg.com/split-type"></script>
+  <script src="https://cdn.jsdelivr.net/npm/animejs/lib/anime.min.js"></script>
+  <script src="assets/js/swiper-bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
